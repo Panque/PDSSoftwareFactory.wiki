@@ -6,7 +6,7 @@ Welcome to the PDSSoftwareFactory wiki!
 #### [Metodo](https://github.com/Panque/PDSSoftwareFactory/wiki/Metodo)
 
 
-## Papeis:
+## Papeis
 
 Renan: Desenvolvedor do front-end.
 
