@@ -9,7 +9,7 @@ Teremos product backlog com suas prioridades sendo definidas entre o cliente e a
 
 ## Meetings
 
-#### [Backup](https://github.com/Panque/PDSSoftwareFactory/wiki/Meetings)
+#### [Meetings](https://github.com/Panque/PDSSoftwareFactory/wiki/Meetings)
 
 
 ## Papeis
