@@ -10,4 +10,4 @@ Decidimos os pontos principais para a primeira entrega.
 
 (17/09)
 
-Trello criado, estabelecemos os design, ficou decidido a criação de um sistema de login junto com a base do site.
+Trello criado, estabelecemos os design, ficou decidido a criação de um sistema de login junto com o protótipo do site.
