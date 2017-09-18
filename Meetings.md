@@ -5,10 +5,11 @@ Tivemos entrega de SD, o projeto não foi iniciado.
 
 (15/09)
 
-Decidimos os pontos principais para a primeira entreg:
+Decidimos os pontos principais para a primeira entrega:
 
 - Criar protótipo;
 - Setar ambiente para programar;
+- Separar host do back-end ao do front-end
 
 
 (17/09)
