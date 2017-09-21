@@ -15,3 +15,8 @@ Decidimos os pontos principais para a primeira entrega:
 (17/09)
 
 Trello criado, heroku app criado e estabelecemos os design do banco e do protótipo, ficou decidido a criação de um sistema de login junto com o protótipo do site.
+
+(20/09)
+
+Estamos com problemas para enviar a descrição do MVP. Estamos fazendo uma descrição melhor e vamos reenviar.
+
