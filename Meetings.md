@@ -20,3 +20,11 @@ Trello criado, heroku app criado e estabelecemos os design do banco e do protót
 
 Estamos com problemas para enviar a descrição do MVP. Estamos fazendo uma descrição melhor e vamos reenviar.
 
+(24/09)
+
+Descrição do MVP foi aceita com incremento de upload de fotos e videos.
+Atividades a fazer:
+- Criar conta no youtube;
+- Criar conta no imgur.com;
+- Pesquisar como fazer upload para imgur;
+- Mandar do website para o API;
