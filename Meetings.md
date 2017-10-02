@@ -30,6 +30,7 @@ Atividades a fazer:
 - Mandar do website para o API;
 
 (01/10)
+
 Atividades da ultima meeting foram realizadas. Upload de imagens pela API está pronto precisamos trazer a imagem do front-end. Front-end precisou usar php para conectar com o banco de dados, Renan passou a semana se adaptando a fazer request e manipular dados.
 
 
