@@ -33,6 +33,8 @@ Atividades a fazer:
 
 Atividades da ultima meeting foram realizadas. Upload de imagens pela API está pronto precisamos trazer a imagem do front-end. Front-end precisou usar php para conectar com o banco de dados, Renan passou a semana se adaptando a fazer request e manipular dados.
 
+[[https://github.com/Panque/PDSSoftwareFactory/commit/751528a93b652a962bf776dfe0e024814e919d96]]
+
 
 
 
