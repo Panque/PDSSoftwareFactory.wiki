@@ -36,6 +36,23 @@ Atividades da ultima meeting foram realizadas. Upload de imagens pela API está 
 [[https://github.com/Panque/PDSSoftwareFactory/blob/master/22184945_1038874639549590_730114097_n.png]]
 
 
+(03/10)
+
+Datas de entregas de outros projetos atrasaram o inicio da sprint
+
+
+(05/10)
+
+Desenho do novo banco feito no gliffy.Nada do fron-end.
+
+
+(08/10)
+
+Tarefas atrasadas no trello, temos uma semana de buffer. Essa sprint foi extendida para 2 semanas. Não se tem mais tarefas para adicionar
+
+(11/10)
+
+
 
 
 
