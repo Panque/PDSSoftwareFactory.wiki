@@ -48,10 +48,21 @@ Desenho do novo banco feito no gliffy.Nada do fron-end.
 
 (08/10)
 
-Tarefas atrasadas no trello, temos uma semana de buffer. Essa sprint foi extendida para 2 semanas. Não se tem mais tarefas para adicionar
+- Tarefas atrasadas no trello, temos uma semana de buffer.
+- Essa sprint foi extendida para 2 semanas. 
+- Não se tem mais tarefas para adicionar
 
 (11/10)
 
+
+Refaturação feita em django, codigo escrito.
+Inicio de criação das funções necessarias, upload de news, busca de new...
+Primeiros testes com sistema de login
+
+(14/10)
+
+Funções necessarias feitas.
+App no Heroku atualizado.
 
 
 
