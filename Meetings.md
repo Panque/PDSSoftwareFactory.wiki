@@ -55,14 +55,17 @@ Desenho do novo banco feito no gliffy.Nada do fron-end.
 (11/10)
 
 
-Refaturação feita em django, codigo escrito.
-Inicio de criação das funções necessarias, upload de news, busca de new...
-Primeiros testes com sistema de login
+- Refaturação feita em django, codigo escrito.
+- Inicio de criação das funções necessarias, upload de news, busca de new...
+- Primeiros testes com sistema de login
 
 (14/10)
 
-Funções necessarias feitas.
-App no Heroku atualizado.
+- Funções necessarias feitas.
+1. Pesquisar associados que sejam alunos
+2. Upload de news, ligando foto, video e usuario
+3. Receber news conforme usuario logado
+- App no Heroku atualizado.
 
 
 
